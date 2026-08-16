@@ -216,7 +216,7 @@ textarea::placeholder {
 
 MODEL_PATH = "data/SVM/model/svm_rbf_C10.0.pkl"
 VECTORIZER_PATH = "./data/tf-idf/tfidf_vectorizer.pkl"
-JAWA_DICT_PATH = "../Dataset/norm_java.csv"
+JAWA_DICT_PATH = "./data/norm_java.csv"
 
 @st.cache_resource(show_spinner=False)
 def load_resources(_model_mtime, _vec_mtime):
